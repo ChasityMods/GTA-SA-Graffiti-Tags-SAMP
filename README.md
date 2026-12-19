@@ -2,7 +2,7 @@
 
 A MoonLoader script by **Chasity** that lets players paint local gang tags on surfaces in GTA: San Andreas and SA:MP (`0.3.7-R5`).
 
-🔗 **Official Page:** [Download & Video Preview on LibertyCity]((https://libertycity.net/files/gta-san-andreas/248971-gta-graffiti-tags-from-single-player-to.html))
+🔗 **Official Page:** [Download & Video Preview on LibertyCity](https://libertycity.net/files/gta-san-andreas/248971-gta-graffiti-tags-from-single-player-to.html)
 
 ## ✨ Highlights
 * **Client-Side Visuals:** Tags spawn locally on your screen without sending server data, making them safe for cinematic shots and roleplay edits.
